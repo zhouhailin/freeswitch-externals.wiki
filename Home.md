@@ -1,1 +1,1 @@
-Welcome to the freeswitch-esl-all wiki!
+Welcome to the freeswitch-externals wiki!
